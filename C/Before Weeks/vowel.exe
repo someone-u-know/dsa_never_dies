@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main(){
+    int x,c;
+    float s;
+    printf("Enter the number of products sold =");
+    scanf("%d",&x);
+    (x==40)?(printf("The salary is = %.2f ",s=300)):((x>40)?(printf("The salary is = %.2f ",s=4.5*x+150)):(printf("The salary is = %.2f ",s=4*x+100)));
+    return 0;
+}

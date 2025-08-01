@@ -1,0 +1,18 @@
+{
+    "configurations": [
+      {
+        "name": "Linux",
+        "includePath": [
+          "${workspaceFolder}/**", // This should include the current directory
+          "/usr/include" // You may need to specify the path to your system's header files
+        ],
+        "defines": [],
+        "compilerPath": "/usr/bin/gcc", // Path to your GCC compiler
+        "cStandard": "c11",
+        "cppStandard": "c++17",
+        "intelliSenseMode": "gcc-x64"
+      }
+    ],
+    "version": 4
+  }
+  

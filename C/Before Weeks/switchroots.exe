@@ -1,0 +1,45 @@
+#include<stdio.h>
+int main(){
+    int mp,mc,mm,me,mcs,per,tot;
+    int tm;
+    printf("Enter marks in Computer Science =");
+    scanf("%d",&mcs);
+    printf("Enter marks in Physics = ");
+    scanf("%d",&mp);
+    printf("Enter marks in Chemistry = ");
+    scanf("%d",&mc);
+    printf("Enter marks in Maths = ");
+    scanf("%d",&mm);
+    printf("Enter marks in English = ");
+    scanf("%d",&me);
+    tot=mcs+mc+mp+me+mm;
+    per=tot/5;
+    tm=per/10;
+    switch(tm)
+    {
+        case 10:
+        case 9:
+            printf("GRADE = O");
+            break;
+        case 8:
+            printf("GRADE = E");
+            break;
+        case 7:
+            printf("GRADE = A");
+            break;
+        case 6:
+            printf("GRADE = B");
+            break;
+        case 5:
+            printf("GRADE = C");
+            break;
+        case 4:
+            printf("GRADE = D");
+            break;
+        default:
+            printf("GRADE = F");
+            break;
+    }
+return 0;
+
+}

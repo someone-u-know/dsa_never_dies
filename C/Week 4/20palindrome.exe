@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main(){
+    int n,rev=0,d;
+    printf("Enter the number which is to be checked =");
+    scanf("%d",&n);
+    int m=n;
+    for (;n>0;n=n/10){
+        d=n%10;
+        rev=(rev*10)+d;
+    }
+    if(m==rev){
+        printf("%d is a palindrome number.",m);
+    }else{
+        printf("%d is not a palindrome number.",m);
+    } 
+    return 0;
+}

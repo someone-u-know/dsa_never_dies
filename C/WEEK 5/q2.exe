@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    int n,sum=0;
+    while(sum<=999){
+        printf("\nEnter a number = ");
+        scanf("%d",&n);
+        sum=sum+n;
+        if (sum>=1000){
+            sum=sum-n;
+        }        
+    }printf("\nThe total sum = %d",sum);
+    
+    return 0;
+}

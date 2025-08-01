@@ -1,0 +1,20 @@
+#include<stdio.h>
+int main(){
+    float x,sum;
+    int n;
+    float num,den;
+    printf("Enter input = ");
+    scanf("%f",&x);
+    printf("Enter no. of terms = ");
+    scanf("%d",&n);
+    x=x*3.14/180;
+    den=1;
+    num=sum=1;
+    for(int i=1;i<n;i++){
+        num=num*x*x*(-1);
+        den=den*(2*i)*(2*i-1);
+        sum=sum+(num/den);
+    }
+    printf("The series is = %.2f",sum);
+    return 0;
+}

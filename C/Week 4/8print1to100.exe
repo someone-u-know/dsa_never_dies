@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main(){
+    int n;
+    printf("Enter the number of times name is to be printed =");
+    scanf("%d",&n);
+    for (int i=1;i<=n;i++){
+        printf("Ripudaman Singh Walia\n",i);
+    }
+    return 0;
+}

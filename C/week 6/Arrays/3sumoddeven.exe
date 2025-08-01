@@ -1,0 +1,23 @@
+#include<stdio.h>
+int main(){
+    int n,esum=0,osum=0,oc=0,ec=0;
+    float avg;
+    printf("Enter the no. of elements in the array = ");
+    scanf("%d",&n);
+    int a[n];
+    printf("Enter the elements of the array = ");
+    for(int i=0;i<n;i++){
+        scanf("%d",&a[i]);
+        if (a[i]%2==0){
+            esum=esum + a[i];
+            ec=ec+1;
+        }
+        else{
+            osum+=a[i];
+            oc=oc+1;
+        }
+    }printf("There exist %d odd terms and their sum is = %d\n",oc,osum);
+    printf("There exist %d even terms and their sum is = %d",ec,esum);
+
+    return 0;
+}

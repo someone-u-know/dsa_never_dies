@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<string.h>
+
+int strsrch(charzx      zdv)
+
+int main(){
+    char s[30];
+    printf("Enter string = ");
+    scanf("%[^\n]",&s);
+    char ch;
+    printf("Enter the element to be searched = ");
+    scanf("%c",&ch);
+    int k=strsrch(char s[],ch);
+    return 0;
+}

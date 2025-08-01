@@ -1,0 +1,45 @@
+#include<stdio.h>
+#include<math.h>
+int main(){
+    float a,b,c,d,r1,r2,im1,im2;
+    int z;
+    printf("Enter a,b and c =");
+    scanf("%f%f%f",&a,&b,&c);
+    d=b*b-4*a*c;
+    if(a==0 && b==0){
+        z=1;
+    }else if (a==0){
+        z=2;
+    }else if(a!=0 && d==0){
+        z=3;
+    }else if(a!=0 && d>0){
+        z=4;
+    }else{
+        z=5;
+    }       
+    switch(z)
+    {
+        case 1:
+            printf("equation not formed.");
+            break;
+        case 2:
+            r1=-c/b;
+            printf("The root is = %.2f",r1);
+            break;
+        case 3:
+            r1=-b/(2*a);
+            r2=-b/(2*a);
+            printf("Both roots are equal to = %.2f",r1);
+            break;
+        case 4:
+            r1=(-b+sqrt(d))/(2*a);
+            r2=(-b-sqrt(d))/(2*a);
+            printf("Distinct roots are = %.2f and %.2f ",r1,r2);
+            break;
+        case 5:
+            r1=r2=-b/(2*a);
+            im1=im2=(sqrt(-d))/(2*a);
+            printf("Roots are imaginary = %.2f+i(%.2f) and %.2f-i(%.2f) ",r1,im1,r1,im1); 
+            break;         
+    }return 0;
+}

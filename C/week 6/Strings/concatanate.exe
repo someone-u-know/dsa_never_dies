@@ -1,0 +1,43 @@
+#include<stdio.h>
+struct people
+{
+    char name[30];
+    int age;
+    char gender[6];
+    int contact;
+};
+int main()
+{
+    struct people s[5];
+       for(int i=0;i<5;i++)
+       {
+            printf("Enter name = ");
+            getchar();
+            scanf("%[^\n]s",s[i].name);
+            printf("Enter age = ");
+            scanf("%d",&s[i].age);
+            printf("Enter gender = ");
+            getchar();
+            scanf("%s",s[i].gender);
+            printf("Enter contact = ");
+            scanf("%d",&s[i].contact);
+            
+            
+            
+        }
+        for(int i=0;i<5;i++)
+        {
+            if(s[i].gender == 70)
+            {
+                printf("Person%d\n",i+1);
+                printf("%s\n",s[i].name);
+                printf("%d\n",s[i].age);
+                printf("%s\n",s[i].gender);
+                printf("%d\n",s[i].contact);
+            }
+            
+            printf("\n");
+        } 
+    return 0;
+    
+}

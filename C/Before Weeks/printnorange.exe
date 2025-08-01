@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main(){
+    int u,l;
+    printf("Enter the loweer limit of range =");
+    scanf("%d",&l);
+    printf("Enter the upper imit of range =");
+    scanf("%d",&u);
+    for(int i=l;i<=u;i++){
+        printf("\n%d",i);
+    }
+    return 0;
+}

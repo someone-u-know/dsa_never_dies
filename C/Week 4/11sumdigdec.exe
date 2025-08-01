@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main(){
+    int s=0;
+    for (int i=0;i<=9;i++){
+        s=s+i;
+    }
+    printf("The sum of digits of deciml number system is = %d ",s);
+    return 0;
+}
